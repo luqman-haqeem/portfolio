@@ -22,7 +22,7 @@
   --color-on-water: #e2edeb;
 
   /* JPS gauge paint, used only as marks that mean something: green for the
-     open, current reading; red for alternate metres and high-water marks;
+     open, current reading; red for alternate metres;
      amber only for focus and links on the dark fields. There is no threshold
      strip — these readings have no thresholds to claim. `danger-ink` is the
      red darkened until it carries small text. */
