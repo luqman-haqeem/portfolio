@@ -771,9 +771,17 @@ export const buildNotes: Record<string, BuildNote> = {
   },
   "palang-ic": {
     title: "Palang IC",
+    shot: {
+      src: "/shots/palang-ic.webp",
+      alt: "The Palang IC editor with the front and back of a placeholder sample card, each crossed at the corner by a band reading Untuk urusan bank sahaja, beside the text field and the PNG and PDF export buttons.",
+      width: 1200,
+      height: 750,
+    },
     blurb:
       "Marks copies of your MyKad for one purpose only, so they can't be reused. Runs entirely in your browser: no upload, no account.",
     accent: "var(--color-info)",
+    liveUrl: "https://palang-ic.luqmanhaqeem.workers.dev/",
+    liveLabel: "Open Palang IC",
   },
   WaterLevel: {
     title: "River monitoring, v1",

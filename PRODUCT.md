@@ -49,7 +49,7 @@ The claims on this site can be checked. Role periods come from real dates, and t
 - Side projects (`lib/resume.ts` `projects`). Education, certifications, skills and practices appear in the printed résumé only.
 - Write-ups for individual builds (`buildNotes`) and the rewrite history of a long-running project (`lineages`).
 - Live and snapshot GitHub data (`lib/github.ts`, `lib/github-snapshot.json`), with a hidden-repo list in `lib/hidden-repos.json`.
-- Screenshots: `public/shots/riverlevel.webp`, `public/shots/simpanresit.webp`, `public/shots/lejar.webp` (all recaptured from the live sites on 2026-12-25).
+- Screenshots: `public/shots/riverlevel.webp`, `public/shots/simpanresit.webp`, `public/shots/lejar.webp`, `public/shots/palang-ic.webp` (all captured from the live sites on 2026-12-25; the Palang IC one uses a placeholder card, not a real MyKad).
 - Missing, and not to be fabricated: testimonials, client logos, press, and traffic or usage metrics for side projects.
 
 ## Product Principles
