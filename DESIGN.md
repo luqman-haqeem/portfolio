@@ -6,7 +6,6 @@ colors:
   plate: "#ffffff"
   ink: "#141816"
   water: "#3d6e6a"
-  water-pale: "#9dbcb8"
   on-water: "#e2edeb"
   level-ok: "#2f8f4e"
   level-alert: "#f2b318"
@@ -37,7 +36,7 @@ typography:
     fontFamily: "Archivo, Helvetica Neue, Arial, system-ui, sans-serif"
     fontSize: "clamp(1.3rem, 2.3vw, 2rem)"
     fontWeight: 500
-    lineHeight: 1.2
+    lineHeight: 1.3
   body:
     fontFamily: "Archivo, Helvetica Neue, Arial, system-ui, sans-serif"
     fontSize: "17px"
@@ -47,14 +46,14 @@ typography:
     fontFamily: "Barlow Condensed, Arial Narrow, Roboto Condensed, system-ui, sans-serif"
     fontSize: "15px"
     fontWeight: 600
-    lineHeight: 1.25
+    lineHeight: 1.5
     letterSpacing: "0.04em"
     fontFeature: "\"tnum\" 1"
   reading-figure:
     fontFamily: "Barlow Condensed, Arial Narrow, Roboto Condensed, system-ui, sans-serif"
-    fontSize: "22px"
+    fontSize: "17px"
     fontWeight: 700
-    lineHeight: 1.25
+    lineHeight: 1.5
     letterSpacing: "0.04em"
     fontFeature: "\"tnum\" 1"
   label:
@@ -67,6 +66,7 @@ rounded:
 spacing:
   gutter-sm: "20px"
   gutter: "40px"
+  row-compact: "20px"
   row: "40px"
   section-sm: "96px"
   section: "128px"
@@ -91,7 +91,10 @@ components:
     textColor: "{colors.enamel}"
     typography: "{typography.label}"
     padding: "0 4px"
-  record-row:
+  experience-row:
+    textColor: "{colors.ink}"
+    padding: "20px 0"
+  project-row:
     textColor: "{colors.ink}"
     padding: "40px 0"
   link-inline:
@@ -114,15 +117,15 @@ components:
 
 # Design System: Luqman Haqeem
 
-> **Source of truth.** Tokens live in the `@theme` block of `app/globals.css`; Tailwind v4 generates utilities from it. The root `tokens.css` is an obsolete extract of the retired dark "observability dashboard" system. Do not read it, import it, or copy values from it.
+> **Source of truth.** Tokens live in the `@theme` block of `app/globals.css`; Tailwind v4 generates utilities from it.
 
 ## Overview
 
 **Creative North Star: "The River Gauge Board"**
 
-The page is read against one painted river staff gauge, the white enamel plate a drainage authority bolts to a bridge pier. Each section is one metre on that plate, and the water rises as the reader goes down. Everything in the system comes from that object: an off-white ground read in daylight, black graduations and rules, teal water fields, and a few paint colours that only appear when they mean something on a gauge (the current reading, a high-water mark, the metre numerals).
+The page is read against one painted river staff gauge, the white enamel plate a drainage authority bolts to a bridge pier. Each section is one metre on that plate, and the water rises as the reader goes down. Everything in the system comes from that object: an off-white ground read in daylight, black graduations and rules, teal water fields, and a few paint colours that only appear when they mean something on a gauge (the current reading, the painted metres and their numerals).
 
-Density is editorial rather than dashboard. A few very large wide-set statements, then long ruled records with condensed figures in a left column and prose on the right. Depth is flat: hard rules, square corners, solid fields. The only things that move are the water and its reading.
+Density is editorial rather than dashboard. A few very large wide-set statements, then ruled records: compact one-line rows for experience, longer ones for projects, with every figure set condensed. Depth is flat: hard rules, square corners, solid fields. The only things that move are the water and its reading.
 
 The world deliberately rejects the developer-portfolio default it replaced: no dark terminal, no hero card, no avatar, no badge wall, no card grid.
 
@@ -138,29 +141,28 @@ The world deliberately rejects the developer-portfolio default it replaced: no d
 A cold daylight palette of enamel, ink and river teal, with gauge paint used as sparse, meaningful marks.
 
 ### Primary
-- **River Teal** (water): the water. Fills the first-viewport reading band and the gauge's rising water (at 80-85% opacity, multiply-blended over the plate), colours outcome figures and status readings, and is the hover colour for every link on light ground. Carries white text.
-- **Shallow Water** (water-pale): the lighter water step, used only as an era fill in the language-bytes chart. Carries ink text, never white.
+- **River Teal** (water): the water. Fills the first-viewport reading band and the gauge's rising water (at 80-85% opacity, multiply-blended over the plate), colours the status reading on closed-source projects, and is the hover colour for every link on light ground. Carries white text.
 - **Spray** (on-water): secondary text and hairline dividers on the water band (labels, detail readings, 50% opacity rules).
 
 ### Secondary
-- **Current Green** (level-ok): the open, current reading. A short solid bar on the rule of the current role and the current rewrite in a lineage. Never text, never a fill behind text.
-- **Gauge Red** (level-danger): the painted metres on the gauge plate (every other metre of E-blocks) and the 3px line of a high-water mark. A mark, never text.
-- **Red Ink** (danger-ink): Gauge Red darkened to carry small text: metre numerals, the "High-water mark" reading, the "Note" tag on a caveat.
+- **Current Green** (level-ok): the open, current reading. A short solid bar on the rule of the current role, and the current generation's mark on the lineage ladder. Never text, never a fill behind text.
+- **Gauge Red** (level-danger): the painted metres on the gauge plate (every other metre of E-blocks), and nothing else. A mark, never text.
+- **Red Ink** (danger-ink): Gauge Red darkened to carry small text: metre numerals and the "Note" tag on a caveat.
 
 ### Tertiary
-- **Warning Amber** (level-alert): appears only on dark fields (ink or water). It is the focus-ring colour inside `.on-dark` regions and the underline and hover colour of the reach links on the ink field. Never used on enamel.
+- **Warning Amber** (level-alert): appears only on dark fields (ink or water). It is the focus-ring colour inside `.on-dark` regions and the underline and hover colour of the reach links, and the hover colour of the print action, on the ink field. Never used on enamel.
 
 ### Neutral
 - **Enamel** (enamel): the page ground, the flat mobile gauge strip, and text on the ink field.
-- **Plate White** (plate): the gauge plate itself, the language section's raised panel, screenshot frames, the tick strip. Also the text colour on water.
-- **Gauge Ink** (ink): all text on light ground, every rule and graduation, the reach field, the level tag. Secondary text is ink at 60-75% opacity rather than a separate grey.
+- **Plate White** (plate): the gauge plate itself, screenshot frames, the tick strip. Also the text colour on water.
+- **Gauge Ink** (ink): all text on light ground, every rule and graduation, the reach field, the level tag. Secondary text is ink at 60-80% opacity rather than a separate grey.
 
 ### Named Rules
-**The Paint Means Something Rule.** Green, red and amber are a gauge's paint. Green marks what is current, red marks metres and a high-water era, amber marks focus and reach on dark fields. If a use cannot be read as one of those, it does not get the colour.
+**The Paint Means Something Rule.** Green, red and amber are a gauge's paint. Green marks what is current, red marks alternate metres and, as Red Ink, the numerals and a caveat's Note tag, amber marks focus and reach on dark fields. If a use cannot be read as one of those, it does not get the colour.
 
 **The No Threshold Strip Rule.** There is no green/amber/red alert-band strip. These readings have no thresholds, so the bands would claim a meaning the content does not have.
 
-**The Ink Opacity Rule.** Hierarchy in text on enamel is ink at 100%, 75%, 70% or 60%. Do not introduce a separate grey token.
+**The Ink Opacity Rule.** Hierarchy in text on enamel is ink at 100%, 80% (a section's reading), 75% or 70% (supporting text), or 60-65% (gauge labels at rest). Do not introduce a separate grey token.
 
 ## Typography
 
@@ -170,13 +172,13 @@ A cold daylight palette of enamel, ink and river teal, with gauge paint used as 
 **Character:** Archivo, stretched on its width axis, speaks in statements; Barlow Condensed, uppercase and tabular, reads like figures painted on a plate. One talks, the other measures.
 
 ### Hierarchy
-- **Display** (800, clamp 2.9rem-6rem, 0.92, width 118%): the single first-viewport statement and the reach heading (5.4vw variant). Max about 13-16ch, balanced.
+- **Display** (800, clamp 2.9rem-6rem, 0.92, width 118%): the first-viewport statement, which is the name itself, max 13ch. The reach heading is a smaller variant (clamp 2.4rem-4.6rem, 0.95, -0.02em), max 16ch. Both balanced.
 - **Headline** (800, clamp 2.1rem-3.6rem, 0.98, width 110%): section heads, max 22ch.
-- **Title** (700, clamp 1.6rem-2rem, width 110%): company and build names in record rows. The lineage problem title steps up to 800 at clamp 1.8rem-2.5rem.
-- **Lede** (500, clamp 1.3rem-2rem, 1.2): the strengths line under the display statement, max 32ch.
-- **Body** (400, 17px, 1.625): prose, max 58-64ch. Supporting prose steps down to 15.5-16.5px.
-- **Reading** (Barlow Condensed 600, 15px, +0.04em, uppercase, tabular): every date, count, duration, status and stack line. Stack lines and relative times keep normal case. Figures in the left column of a record step up to 22px 700; lineage generation labels to 28px.
-- **Label** (Barlow Condensed 700, 14-15px, +0.06em, uppercase): gauge navigation labels and the level tag.
+- **Title** (700, clamp 1.6rem-2rem, width 110%): project names in project rows. The lineage problem title steps up to 800 at clamp 1.8rem-2.5rem.
+- **Lede** (500, clamp 1.3rem-2rem, 1.3): the role line under the display statement, max 34ch, with the tagline on its own line at 70%.
+- **Body** (400, 17px, 1.625): prose, max 58-62ch. Project highlights, lineage notes and caveats step down to 16px; the older-projects list runs to 80ch.
+- **Reading** (Barlow Condensed 600, 15px, +0.04em, uppercase, tabular): every date, count and status. Project stack and repo lines (commits, last push, languages) are 500 weight at 75% and keep normal case. Role and generation periods step up to 17px, section readings to 18px, lineage generation labels to 28px 700.
+- **Label** (Barlow Condensed 700, 14px on the rail and 15px on the flat strip, +0.06em, uppercase): gauge navigation labels. The level tag is 13px, untracked and tabular.
 
 ### Named Rules
 **The Measure Not Prose Rule.** Anything that is a number, a date, a period or a status is set as a Reading in Barlow Condensed. Sentences are never set in it.
@@ -189,30 +191,30 @@ A cold daylight palette of enamel, ink and river teal, with gauge paint used as 
 
 Desktop (from 1024px) is a two-column grid: a 12.5rem sticky gauge rail on the left at full viewport height, and the content column beside it. Content gutters are 20px on phones and 40px from 640px, with the right gutter growing to 64px at 1024px and 96px at 1280px. Sections pad 96px vertically on phones and 128px from 640px.
 
-The first viewport fills the screen: a top rule carrying name and role against the base and timezone, the display statement centred in the remaining space, and the water band at the foot with three readings in three columns from 640px.
+The first viewport fills the screen (less the 3.25rem flat strip under 1024px): the name and role line centred vertically in the open space, and the water band at the foot with two readings, side by side from 640px.
 
-Records are ruled rows (2px ink top rule, 40px vertical padding). Work rows use a fixed 12.5rem figure column against the prose column from 768px, the same width as the rail, so figures line up down the page. Builds rows split into two equal halves from 1024px. The languages section is a 1.1fr / 1fr pair from 1280px.
+Records are ruled rows with a 2px ink top rule. Experience rows are compact (20px vertical padding), with a fixed 12.5rem period column against the role from 768px, the same width as the rail. Project rows get 40px and split into two equal halves from 1024px: name, reading and write-up on the left, highlights or a screenshot on the right. The lineage that opens the projects section is a 1fr / 1.05fr pair from 1280px.
 
 Under 1024px the gauge lies flat as a sticky strip at the top edge: section tabs, then a 10px tick strip with the water filling it left to right. Scroll padding is 4.5rem on narrow screens and 1.5rem on desktop so anchors land below the strip.
 
-**The One Column Of Figures Rule.** Dates and durations live in the 12.5rem left column of a record; prose lives to the right. Do not put figures inline at the start of prose.
+**The One Column Of Figures Rule.** In a dated record, the period lives in the 12.5rem left column and the text lives to the right. A project's figures sit on their own reading line under its name. Do not put figures inline at the start of prose.
 
 ## Elevation & Depth
 
-The system is completely flat. There are no shadows and no gradients that suggest light. Depth comes from three things only: solid fields (the plate-white languages panel, the teal water band, the ink reach field), 2px ink rules and frames, and the water itself, which is semi-transparent teal multiply-blended over the gauge face so the graduations show through it.
+The system is completely flat. There are no shadows and no gradients that suggest light. Depth comes from three things only: solid fields (the plate-white gauge, the teal water band, the ink reach field), 2px ink rules and frames, and the water itself, which is semi-transparent teal multiply-blended over the gauge face so the graduations show through it.
 
 **The Flat Plate Rule.** Nothing casts a shadow or lifts on hover. A surface is distinguished by its fill and its rule, the way paint sits on enamel.
 
 ## Shapes
 
-Every corner is square (0px). Borders are 2px solid ink on frames (gauge plate, screenshots, era bars) and on section and row rules. Lighter divisions use 1px hairlines: ink at 20-25% between project lines and before caveats, Spray at 50% on the water band. Marks are short solid bars: 3px high-water lines, 3px by 16px bullet dashes, a 6px by 112px current-green bar on a row rule. The only curve in the system is the water's surface, a gentle wave drawn across the top of every water field.
+Every corner is square (0px). Borders are 2px solid ink on frames (gauge plate, screenshots), on section and row rules, and as the lineage ladder's upright. Lighter divisions use 1px hairlines: ink at 25% before caveats, Spray at 50% on the water band. Marks are short solid bars: 3px by 16px bullet dashes and ladder marks (24px long for the current generation), and a 6px by 112px current-green bar on a row rule. The only curve in the system is the water's surface, a gentle wave drawn across the top of every water field.
 
 **The Gauge Mark Rule.** Bullets, markers and indicators are drawn as short horizontal bars, the same marks as graduations on the plate. Not dots, not glyphs, not icons.
 
 ## Components
 
 ### Gauge Rail (signature)
-The staff gauge and the page navigation in one. A 64px plate-white column with a 2px ink frame, painted with alternating E-blocks (one per 10 cm), the metres alternately ink and Gauge Red, numerals in Red Ink on small plate patches. Teal water rises from the bottom in step with scroll. Beside it, section labels sit at each metre's midpoint: a 2px ink tick (10px, widening to 20px when current) and the label at 60% opacity, full opacity on hover or when current, hover colour River Teal. An ink level tag with an enamel `x.xx m` reading rides the water surface. On narrow screens it is the flat strip described in Layout; the current tab gets a 3px ink underline.
+The staff gauge and the page navigation in one. A 64px plate-white column with a 2px ink frame, painted with alternating E-blocks (one per 10 cm), the metres alternately ink and Gauge Red, numerals in Red Ink on small plate patches. Teal water rises from the bottom in step with scroll. It has four levels: Intro, Experience, Projects, Contact. Beside it, section labels sit at each metre's midpoint: a 2px ink tick (10px, widening to 20px when current) and the label at 60% opacity, full opacity on hover or when current, hover colour River Teal. An ink level tag with an enamel `x.xx m` reading rides the water surface. On narrow screens it is the flat strip described in Layout; tabs rest at 65% opacity, and the current one is full opacity with a 3px ink underline.
 - **Motion:** only the water's height/width and the level tag's position transition, 300ms on the water ease (`cubic-bezier(0.22, 1, 0.36, 1)`). Under reduced motion the level still tracks scroll but jumps.
 
 ### Section Head
@@ -224,17 +226,14 @@ The measurement primitive: Barlow Condensed 600, uppercase, +0.04em, tabular fig
 ### Water Band
 The water's surface (a filled wave, 20-24px tall, in River Teal) above a solid teal field of readings. Each reading has a 1px Spray hairline on top, a Spray label, a 17px semibold white value and a Spray detail line. The region is `on-dark`, so focus rings switch to amber.
 
-### Record Row
-A ruled list item: 2px ink top rule, 40px vertical padding, figures column plus prose column. The current item carries the Current Green bar on its rule. Projects inside a role are native disclosures with a drawn plus/minus (2.5px strokes) and a River Teal outcome reading at the far right; rows are separated by ink hairlines at 20%.
+### Experience Row
+One line per role: a 2px ink top rule (the last row also closes with one), 20px vertical padding, the period as a 17px bold Reading in the figure column, then the company in bold and the title at 75% opacity at 18px. The current role carries the Current Green bar on its rule. Rows do not expand and list no work done inside the company.
 
-### High-Water Mark
-A 3px Gauge Red line filling the width, ending in a bold Red Ink reading naming the era and its years. Kept for an era on the record, not for errors.
+### Project Row
+A ruled list item with 40px vertical padding. Left half: Title, a reading line (repo figures at 75% ink, or a River Teal status for closed source), body prose and an outbound link. Right half: highlights led by ink dashes, a caveat behind a hairline with a Red Ink "Note" tag, or a Screenshot Frame. Repos not pushed for three years drop to a plain list under a small "Older than three years" reading.
 
-### Mark-Weight Graduations
-Language confidence drawn as ten ink graduations, every fifth tall (44px against 26px), their width set by confidence (7px, 4.5px, 2.5px, 1.25px). Not a bar, not a percentage, not a badge.
-
-### Era Bar
-A 40px row framed in 2px ink, split into language shares with 1px ink dividers. Fills come in a fixed order: ink, River Teal, Shallow Water, Plate White, never paint colours. Labels are 13px bold uppercase Readings, shown only when the share is 14% or more. Each language keeps the same fill in every year.
+### Lineage Ladder (signature)
+The rewrites of one long-running project, newest first, on a 2px ink upright. Each generation is a rung: a 3px mark (16px ink, or 24px Current Green for the one that is live), a 28px bold generation label with its period beside it, the stack in semibold and a 16px note, indented 28px from the upright with 40px between rungs.
 
 ### Links
 - **Inline:** ink, semibold, 2px underline at 0.22em offset, River Teal on hover, with a drawn outbound arrow (1.8px square-capped stroke) for external targets.
@@ -254,7 +253,7 @@ Printing emits a black-on-white résumé: navigation and interactive regions hid
 ### Do:
 - **Do** set every date, count, period and status as a Reading (Barlow Condensed, uppercase, tabular).
 - **Do** separate sections and rows with 2px ink rules and keep every corner square.
-- **Do** keep green for what is current, red for metres and high-water marks, and amber for focus and reach links on dark fields only.
+- **Do** keep green for what is current, red for metres (and Red Ink for their numerals and Note tags), and amber for focus and link accents on dark fields only.
 - **Do** put a new section on the gauge: add it to the rail's levels so the water and navigation stay one system.
 - **Do** keep motion to the water and its reading, 300ms on the water ease, and let reduced motion jump.
 - **Do** draw markers as short solid bars matching the gauge graduations.
@@ -266,4 +265,3 @@ Printing emits a black-on-white résumé: navigation and interactive regions hid
 - **Don't** set sentences in Barlow Condensed, or track Archivo out instead of stretching it.
 - **Don't** put a small uppercase label above a heading; a section's reading sits beside it.
 - **Don't** use cards, badge rows, avatars, a hero card, or a dark theme.
-- **Don't** take values from the root `tokens.css`; it belongs to the retired system.
