@@ -536,7 +536,7 @@ export const projects: Project[] = [
     pinAfter: "water-level",
     shot: {
       src: "/shots/simpanresit.webp",
-      alt: "The Simpan Resit landing page, headlined Smart Tax Relief Made Simple, beside a phone mockup showing tracked tax relief totals by category against their LHDN limits.",
+      alt: "The Simpan Resit landing page, headlined Smart Tax Relief Made Simple, beside a phone mockup showing the amount claimable for 2026 and how much of each relief's limit is used.",
       width: 1200,
       height: 750,
     },
@@ -735,7 +735,7 @@ export const buildNotes: Record<string, BuildNote> = {
     title: "River Level Monitoring",
     shot: {
       src: "/shots/riverlevel.webp",
-      alt: "The River Level dashboard listing Selangor monitoring stations, each showing its current water level in metres, its district, how long ago it reported, and a warning, alert or danger badge.",
+      alt: "The River Level dashboard listing Selangor monitoring stations, each showing its current water level in metres, its district, how long ago it reported, and an alert or warning badge.",
       width: 1200,
       height: 750,
     },
@@ -748,6 +748,20 @@ export const buildNotes: Record<string, BuildNote> = {
     accent: "var(--color-info)",
     liveUrl: "https://riverlevel.netlify.app/stations",
     liveLabel: "riverlevel.netlify.app",
+  },
+  lejar: {
+    title: "Lejar",
+    shot: {
+      src: "/shots/lejar.webp",
+      alt: "The Lejar landing page, headlined Every workshop visit, stamped in your book, inside a violet rubber-stamp frame on a cream service-book page with empty stamp boxes around it.",
+      width: 1200,
+      height: 750,
+    },
+    blurb:
+      "A digital service book for Malaysian car and motorbike owners. Snap the workshop receipt, check what it read, and save it. It then shows what's due next, and prints the full history for a buyer when you sell.",
+    accent: "var(--color-violet)",
+    liveUrl: "https://lejar.simpanresit.com/",
+    liveLabel: "lejar.simpanresit.com",
   },
   "career-agent": {
     title: "Career Agent",

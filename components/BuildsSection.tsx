@@ -177,11 +177,13 @@ export default function BuildsSection({ github }: { github: GithubData }) {
                 <p className="mt-4 max-w-[60ch] text-[17px] leading-relaxed">
                   {note?.blurb ?? repo.description ?? "No description on GitHub yet."}
                 </p>
-                <p className="mt-4 text-[16px]">
+                <p className="mt-4 flex flex-wrap gap-x-6 gap-y-2 text-[16px]">
+                  {note?.liveUrl && <OutLink href={note.liveUrl}>{note.liveLabel ?? "Open it"}</OutLink>}
                   <OutLink href={repo.url}>{repo.name} on GitHub</OutLink>
                 </p>
               </div>
-              <div>
+              <div className="space-y-6">
+                {note?.shot && <Screenshot shot={note.shot} href={note.liveUrl} />}
                 {note?.highlights && (
                   <ul className="space-y-2">
                     {note.highlights.map((h) => (
@@ -193,7 +195,7 @@ export default function BuildsSection({ github }: { github: GithubData }) {
                   </ul>
                 )}
                 {note?.caveat && (
-                  <p className="mt-6 max-w-[60ch] border-t border-ink/25 pt-4 text-[16px] leading-relaxed">
+                  <p className="max-w-[60ch] border-t border-ink/25 pt-4 text-[16px] leading-relaxed">
                     <Reading className="mr-2 font-bold text-danger-ink">Note</Reading>
                     {note.caveat}
                   </p>
