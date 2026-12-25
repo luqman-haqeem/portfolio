@@ -1,10 +1,10 @@
 {
-  "syncedAt": "2026-09-13T02:59:30.370Z",
+  "syncedAt": "2026-12-25T07:50:02.315Z",
   "profile": {
     "login": "luqman-haqeem",
     "name": "Luqman",
     "createdAt": "2020-03-13T15:08:20Z",
-    "publicRepos": 7,
+    "publicRepos": 9,
     "followers": 1
   },
   "repos": [
@@ -15,18 +15,54 @@
       "homepage": "https://riverlevel.netlify.app/",
       "language": "TypeScript",
       "languages": {
-        "TypeScript": 404499,
-        "JavaScript": 16842,
+        "TypeScript": 740445,
+        "JavaScript": 20787,
+        "Shell": 11896,
         "CSS": 7635,
-        "HTML": 1748
+        "HTML": 2356
       },
-      "topics": [],
+      "topics": [
+        "cloudflare-workers",
+        "convex",
+        "flood-monitoring",
+        "malaysia",
+        "pwa",
+        "river-level",
+        "selangor",
+        "typescript",
+        "vite"
+      ],
       "stars": 0,
       "fork": false,
       "archived": false,
       "createdAt": "2024-08-23T08:37:21Z",
-      "pushedAt": "2026-09-12T12:25:43Z",
-      "commitCount": 284
+      "pushedAt": "2026-12-25T07:47:29Z",
+      "commitCount": 477
+    },
+    {
+      "name": "portfolio",
+      "description": "My portfolio site, laid out like a river staff gauge, with projects pulled live from GitHub.",
+      "url": "https://github.com/luqman-haqeem/portfolio",
+      "homepage": "https://portfolio.luqmanhaqeem.workers.dev",
+      "language": "TypeScript",
+      "languages": {
+        "TypeScript": 92514,
+        "JavaScript": 6926,
+        "CSS": 3592
+      },
+      "topics": [
+        "cloudflare-workers",
+        "nextjs",
+        "portfolio",
+        "tailwindcss",
+        "typescript"
+      ],
+      "stars": 0,
+      "fork": false,
+      "archived": false,
+      "createdAt": "2026-09-11T15:58:32Z",
+      "pushedAt": "2026-12-25T04:28:49Z",
+      "commitCount": 43
     },
     {
       "name": "luqman-haqeem",
@@ -40,47 +76,94 @@
       "fork": false,
       "archived": false,
       "createdAt": "2023-05-28T04:57:14Z",
-      "pushedAt": "2026-09-12T12:07:56Z",
-      "commitCount": 13
+      "pushedAt": "2026-12-25T04:20:30Z",
+      "commitCount": 14
     },
     {
-      "name": "portfolio",
-      "description": null,
-      "url": "https://github.com/luqman-haqeem/portfolio",
-      "homepage": null,
+      "name": "lejar",
+      "description": "Lejar: a digital vehicle service book for Malaysian car and motorbike owners. Cloudflare Workers + Hono + D1 + R2.",
+      "url": "https://github.com/luqman-haqeem/lejar",
+      "homepage": "https://lejar.simpanresit.com",
       "language": "TypeScript",
       "languages": {
-        "TypeScript": 166730,
-        "CSS": 5344,
-        "JavaScript": 4587
+        "TypeScript": 803818,
+        "CSS": 42789,
+        "Shell": 38591,
+        "JavaScript": 25556,
+        "Python": 1844
       },
-      "topics": [],
+      "topics": [
+        "cloudflare-d1",
+        "cloudflare-workers",
+        "hono",
+        "malaysia",
+        "service-history",
+        "typescript",
+        "vehicle-maintenance"
+      ],
       "stars": 0,
       "fork": false,
       "archived": false,
-      "createdAt": "2026-09-11T15:58:32Z",
-      "pushedAt": "2026-09-12T12:01:39Z",
-      "commitCount": 24
+      "createdAt": "2026-11-19T00:33:20Z",
+      "pushedAt": "2026-12-25T04:02:05Z",
+      "commitCount": 187
     },
     {
       "name": "career-agent",
-      "description": null,
+      "description": "A private Telegram bot that remembers your career, scores job fit and writes tailored resumes without inventing experience.",
       "url": "https://github.com/luqman-haqeem/career-agent",
       "homepage": null,
       "language": "Python",
       "languages": {
-        "Python": 280027,
+        "Python": 299144,
         "Jinja": 2733,
         "Dockerfile": 1716,
         "Shell": 950
       },
-      "topics": [],
+      "topics": [
+        "job-search",
+        "llm",
+        "openrouter",
+        "python",
+        "resume",
+        "telegram-bot"
+      ],
       "stars": 0,
       "fork": false,
       "archived": false,
       "createdAt": "2026-06-05T02:38:45Z",
-      "pushedAt": "2026-09-04T12:02:17Z",
-      "commitCount": 83
+      "pushedAt": "2026-11-08T03:44:51Z",
+      "commitCount": 84
+    },
+    {
+      "name": "palang-ic",
+      "description": "Add a palang to MyKad copies, entirely in your browser. No upload, no server, no account.",
+      "url": "https://github.com/luqman-haqeem/palang-ic",
+      "homepage": "https://palang-ic.luqmanhaqeem.workers.dev",
+      "language": "TypeScript",
+      "languages": {
+        "TypeScript": 167947,
+        "HTML": 581,
+        "CSS": 77
+      },
+      "topics": [
+        "canvas",
+        "cloudflare-workers",
+        "konva",
+        "malaysia",
+        "mykad",
+        "privacy-tools",
+        "pwa",
+        "react",
+        "typescript",
+        "vite"
+      ],
+      "stars": 0,
+      "fork": false,
+      "archived": false,
+      "createdAt": "2026-10-04T03:33:42Z",
+      "pushedAt": "2026-10-30T12:37:39Z",
+      "commitCount": 79
     },
     {
       "name": "WaterLevel",
@@ -103,133 +186,168 @@
       "fork": false,
       "archived": false,
       "createdAt": "2022-12-16T03:07:56Z",
-      "pushedAt": "2024-12-10T03:32:59Z",
-      "commitCount": 129
-    },
-    {
-      "name": "voting-system",
-      "description": "an online voting system for my final project",
-      "url": "https://github.com/luqman-haqeem/voting-system",
-      "homepage": null,
-      "language": "PHP",
-      "languages": {
-        "PHP": 434917,
-        "CSS": 203950,
-        "SCSS": 21977,
-        "JavaScript": 9410,
-        "Hack": 7649
-      },
-      "topics": [],
-      "stars": 0,
-      "fork": false,
-      "archived": false,
-      "createdAt": "2020-08-07T16:37:48Z",
-      "pushedAt": "2022-11-01T06:07:55Z",
-      "commitCount": 185
+      "pushedAt": "2026-10-19T09:54:59Z",
+      "commitCount": 133
     }
   ],
   "commits": {
     "water-level": [
       {
-        "sha": "877a30e",
-        "date": "2026-09-02T08:28:28Z",
-        "message": "Merge pull request #72 from luqman-haqeem/security/reduce-public-query-surface",
-        "url": "https://github.com/luqman-haqeem/water-level/commit/877a30e76064ead895ebbfc81729347dd941d92d"
+        "sha": "2fa74cc",
+        "date": "2026-12-25T04:36:42Z",
+        "message": "Merge pull request #154 from luqman-haqeem/fix/deploy-keys-and-alert-retry",
+        "url": "https://github.com/luqman-haqeem/water-level/commit/2fa74cca0316913fa9623a59570e7b5e59eb96fa"
       },
       {
-        "sha": "90b69d1",
-        "date": "2026-09-02T08:10:49Z",
-        "message": "security: shrink public query surface, add headers, fix district race",
-        "url": "https://github.com/luqman-haqeem/water-level/commit/90b69d167b5d329b4b1b40f5263e1c2b4ac22692"
+        "sha": "7f98ff2",
+        "date": "2026-12-25T04:28:49Z",
+        "message": "ci: use the Production environment for deploys",
+        "url": "https://github.com/luqman-haqeem/water-level/commit/7f98ff26b55d3b2c496d63cc5abaf2061b3d5a9e"
       },
       {
-        "sha": "54b2051",
-        "date": "2026-09-02T08:05:13Z",
-        "message": "Merge pull request #71 from luqman-haqeem/security/harden-netlify-edge-surface",
-        "url": "https://github.com/luqman-haqeem/water-level/commit/54b2051af3f0e1b7d395735a0fe5640e5583fe71"
+        "sha": "a97d7b6",
+        "date": "2026-12-25T04:03:37Z",
+        "message": "ci: keep deploy credentials out of pull requests and branches",
+        "url": "https://github.com/luqman-haqeem/water-level/commit/a97d7b6574803236472db14add229279d45e3102"
       },
       {
-        "sha": "f45bc4b",
-        "date": "2026-09-02T07:40:44Z",
-        "message": "security: fix SSRF in image proxy and spoofing in OG endpoint",
-        "url": "https://github.com/luqman-haqeem/water-level/commit/f45bc4b0b1896769db12d06b3c982921a21fdba0"
+        "sha": "658f753",
+        "date": "2026-12-25T04:03:37Z",
+        "message": "fix: retry Danger Notifications that could not be sent",
+        "url": "https://github.com/luqman-haqeem/water-level/commit/658f7539c90b238ddfa56fa9d8dc489ac3025020"
       },
       {
-        "sha": "c817376",
-        "date": "2026-09-02T07:33:57Z",
-        "message": "Merge pull request #70 from luqman-haqeem/fix/weekly-sync-wipes-station-metadata",
-        "url": "https://github.com/luqman-haqeem/water-level/commit/c817376c96bec7b7171256c552117a86f9dd142a"
+        "sha": "d9a2f27",
+        "date": "2026-12-25T04:00:20Z",
+        "message": "Merge pull request #153 from luqman-haqeem/og-image-redesign",
+        "url": "https://github.com/luqman-haqeem/water-level/commit/d9a2f27c7024dc8aa8a26a1954c324a817ee42d6"
       },
       {
-        "sha": "df80e2f",
-        "date": "2026-09-02T07:19:53Z",
-        "message": "fix: weekly station sync no longer wipes coordinates and thresholds",
-        "url": "https://github.com/luqman-haqeem/water-level/commit/df80e2fed23eef3fb7ef9eb73898bf1df5ed5151"
+        "sha": "dfb37a3",
+        "date": "2026-12-25T03:56:48Z",
+        "message": "feat: redesign the link-preview cards and fix the broken Station ones",
+        "url": "https://github.com/luqman-haqeem/water-level/commit/dfb37a3306e93db9107b372a22f8fdb99c8f694c"
       },
       {
-        "sha": "c749c35",
-        "date": "2026-09-02T07:14:27Z",
-        "message": "Merge pull request #68 from luqman-haqeem/security/close-public-write-surface",
-        "url": "https://github.com/luqman-haqeem/water-level/commit/c749c359cd244ed224dff55ab82d21c2bf041895"
+        "sha": "2d0f648",
+        "date": "2026-12-25T03:54:06Z",
+        "message": "Merge pull request #152 from luqman-haqeem/worktree-issue-141",
+        "url": "https://github.com/luqman-haqeem/water-level/commit/2d0f648e7f53569b99929c2654bebe82592b4f11"
       },
       {
-        "sha": "93e2fae",
-        "date": "2026-09-02T06:52:00Z",
-        "message": "security: close the public write surface — 9 endpoints to 0 (#66 C-1, C-2, H-1, H-2)",
-        "url": "https://github.com/luqman-haqeem/water-level/commit/93e2fae665808cef51548f0ce6063e38511a5d17"
+        "sha": "cabe00b",
+        "date": "2026-12-24T17:23:11Z",
+        "message": "fix: keep unsubscribed Stations from coming back as tags (#141)",
+        "url": "https://github.com/luqman-haqeem/water-level/commit/cabe00bcae0e9cab97887e476b1e4d67a419b43c"
       }
     ],
     "portfolio": [
       {
-        "sha": "91510a2",
-        "date": "2026-09-12T12:01:37Z",
-        "message": "Stop positioning myself as backend-only",
-        "url": "https://github.com/luqman-haqeem/portfolio/commit/91510a2d30bf948250f8aea751b1a4858f8bb770"
+        "sha": "29d5ec6",
+        "date": "2026-12-25T04:28:49Z",
+        "message": "Merge pull request #19 from luqman-haqeem/docs/refresh-design-docs",
+        "url": "https://github.com/luqman-haqeem/portfolio/commit/29d5ec65db242a03793d8f0963cde02f07078013"
       },
       {
-        "sha": "9b88661",
-        "date": "2026-09-12T02:52:27Z",
-        "message": "Correct the super app portal to CodeIgniter 3",
-        "url": "https://github.com/luqman-haqeem/portfolio/commit/9b886614d790bcf9d2a685d56fc96212a9466186"
+        "sha": "ab6ec6a",
+        "date": "2026-12-25T04:24:39Z",
+        "message": "Bring the product and design docs in line with the showcase site",
+        "url": "https://github.com/luqman-haqeem/portfolio/commit/ab6ec6a4b709a8948b41e44fe4b019463688698d"
       },
       {
-        "sha": "3f048c1",
-        "date": "2026-09-12T01:44:46Z",
-        "message": "Fix the section seams, stretched cards and a run-on chip count",
-        "url": "https://github.com/luqman-haqeem/portfolio/commit/3f048c12f008aa62b2dc4d448a3eec73d939f568"
+        "sha": "bba8d9e",
+        "date": "2026-11-24T00:36:51Z",
+        "message": "Merge pull request #18 from luqman-haqeem/ci/test-and-lint",
+        "url": "https://github.com/luqman-haqeem/portfolio/commit/bba8d9edb3ca4eb2fcf617c9aa82aaafd7b6ef20"
       },
       {
-        "sha": "afabb41",
-        "date": "2026-09-12T01:37:04Z",
-        "message": "Limit the builds grid to the last three years",
-        "url": "https://github.com/luqman-haqeem/portfolio/commit/afabb411540cbd88eeab977f149ca98e0c1b2240"
+        "sha": "f0145d0",
+        "date": "2026-11-23T12:40:30Z",
+        "message": "Run tests and strict lint in CI, including on pull requests",
+        "url": "https://github.com/luqman-haqeem/portfolio/commit/f0145d065841990c5fb998e39cabe00030be889f"
       },
       {
-        "sha": "7f14d4e",
-        "date": "2026-09-12T01:31:10Z",
-        "message": "Show the live products, not just describe them",
-        "url": "https://github.com/luqman-haqeem/portfolio/commit/7f14d4e952cd6f9b83fe40f04365412d0a160158"
+        "sha": "b4c992f",
+        "date": "2026-11-23T11:00:10Z",
+        "message": "Merge pull request #17 from luqman-haqeem/redesign/river-gauge",
+        "url": "https://github.com/luqman-haqeem/portfolio/commit/b4c992f7b5d9c4e108da2cd01133a56d78d48ed0"
       },
       {
-        "sha": "a700647",
-        "date": "2026-09-12T01:27:46Z",
-        "message": "Move Simpan Resit into the main grid, above Career Agent",
-        "url": "https://github.com/luqman-haqeem/portfolio/commit/a7006479f7a8ab2be712ada992d2ed2f65f4e916"
+        "sha": "be05386",
+        "date": "2026-11-22T15:47:21Z",
+        "message": "Turn the site from a résumé into a project showcase",
+        "url": "https://github.com/luqman-haqeem/portfolio/commit/be05386db7d7f7acb49d5ff2c861f32f10a32449"
       },
       {
-        "sha": "8ed7064",
-        "date": "2026-09-12T01:14:24Z",
-        "message": "Add real per-project dates, and correct the record from LinkedIn",
-        "url": "https://github.com/luqman-haqeem/portfolio/commit/8ed7064655913098154952654a3cb7acca0ab4f9"
+        "sha": "1f1c480",
+        "date": "2026-11-21T03:33:40Z",
+        "message": "Merge pull request #16 from luqman-haqeem/redesign/river-gauge",
+        "url": "https://github.com/luqman-haqeem/portfolio/commit/1f1c480559e933122033b17d5ff75cf1b769eeff"
       },
       {
-        "sha": "5ba1c4e",
-        "date": "2026-09-11T16:29:20Z",
-        "message": "Correct the RSVP system's stack and the lucky draw's wording",
-        "url": "https://github.com/luqman-haqeem/portfolio/commit/5ba1c4e132ac335d99d9448e60cc1843d92aecbf"
+        "sha": "4289d04",
+        "date": "2026-11-21T03:31:39Z",
+        "message": "Redesign the site as a river staff gauge",
+        "url": "https://github.com/luqman-haqeem/portfolio/commit/4289d04960990ac8b64e128bf6147e72e68b547c"
+      }
+    ],
+    "lejar": [
+      {
+        "sha": "f6a0284",
+        "date": "2026-12-25T04:02:05Z",
+        "message": "Merge pull request #83 from luqman-haqeem/last-limits",
+        "url": "https://github.com/luqman-haqeem/lejar/commit/f6a02845f55f36ea69122765f6374757cc472fb8"
+      },
+      {
+        "sha": "209855a",
+        "date": "2026-12-25T03:58:05Z",
+        "message": "Say in the Privacy Notice that Lejar keeps a daily count of attached photos",
+        "url": "https://github.com/luqman-haqeem/lejar/commit/209855ada1bcba85793b6e92eacfee5483b89ae2"
+      },
+      {
+        "sha": "58af1f8",
+        "date": "2026-12-24T17:26:37Z",
+        "message": "Correct comments on the photo upload count and say why the cleanup's place is saved before it deletes",
+        "url": "https://github.com/luqman-haqeem/lejar/commit/58af1f8504e519a59898aaefec15f40fd71579f1"
+      },
+      {
+        "sha": "f627a8f",
+        "date": "2026-12-24T17:25:02Z",
+        "message": "Limit photo uploads a day, own categories and the size of every other form, and let the orphan photo cleanup get through the whole bucket",
+        "url": "https://github.com/luqman-haqeem/lejar/commit/f627a8f9f4d1d5f3062a1784e9353c0fa0e9875c"
+      },
+      {
+        "sha": "ede1916",
+        "date": "2026-12-24T17:04:33Z",
+        "message": "Merge pull request #82 from luqman-haqeem/upload-size",
+        "url": "https://github.com/luqman-haqeem/lejar/commit/ede191666756c18b268d6c3c10b5dc209d0a064a"
+      },
+      {
+        "sha": "8aafdf7",
+        "date": "2026-12-24T17:03:58Z",
+        "message": "Merge commit '6ead19f31a813996dfa5a7a68f38e3c2807f5f17' into upload-size",
+        "url": "https://github.com/luqman-haqeem/lejar/commit/8aafdf79999cee7599d82be1c1e15c844dd54b8c"
+      },
+      {
+        "sha": "6ead19f",
+        "date": "2026-12-24T17:02:03Z",
+        "message": "Merge pull request #81 from luqman-haqeem/storage-caps",
+        "url": "https://github.com/luqman-haqeem/lejar/commit/6ead19f31a813996dfa5a7a68f38e3c2807f5f17"
+      },
+      {
+        "sha": "f01d685",
+        "date": "2026-12-24T16:31:26Z",
+        "message": "Keep the photo and the saved service when saves race for the last place, and don't scan a receipt there's no room to save",
+        "url": "https://github.com/luqman-haqeem/lejar/commit/f01d6856c820951202837eb772414210ae0c6249"
       }
     ],
     "career-agent": [
+      {
+        "sha": "ef7a6d3",
+        "date": "2026-11-08T03:44:49Z",
+        "message": "feat(resume): score and revise a resume before sending, with a 90-point gate",
+        "url": "https://github.com/luqman-haqeem/career-agent/commit/ef7a6d306863b868820a2cbf18055d00803a6e1b"
+      },
       {
         "sha": "0f3adc3",
         "date": "2026-09-04T12:02:16Z",
@@ -271,112 +389,56 @@
         "date": "2026-08-21T10:11:05Z",
         "message": "feat: pull JobStreet listings from its search API instead of scraping",
         "url": "https://github.com/luqman-haqeem/career-agent/commit/d0df67bc7f39c0822dc1eed9d975fb4fc2debdb6"
-      },
-      {
-        "sha": "93ef459",
-        "date": "2026-08-21T10:04:09Z",
-        "message": "feat: run two job threads at once, and hard-cap it at two",
-        "url": "https://github.com/luqman-haqeem/career-agent/commit/93ef4596d084116199548d31ee0e8f6d909fb893"
       }
     ],
-    "WaterLevel": [
+    "palang-ic": [
       {
-        "sha": "98f0dac",
-        "date": "2024-12-10T03:32:39Z",
-        "message": "update README",
-        "url": "https://github.com/luqman-haqeem/WaterLevel/commit/98f0daca349dc0959f86d5f8be4edefbf00fdb5f"
+        "sha": "7b3fb43",
+        "date": "2026-10-30T12:37:38Z",
+        "message": "Merge pull request #8 from luqman-haqeem/feat/page-document",
+        "url": "https://github.com/luqman-haqeem/palang-ic/commit/7b3fb430de4699a7de814c1ed0d9505f90d035d6"
       },
       {
-        "sha": "1dae123",
-        "date": "2024-05-01T11:22:45Z",
-        "message": "Merge pull request #21 from luqman-haqeem/dev",
-        "url": "https://github.com/luqman-haqeem/WaterLevel/commit/1dae1238cf087f45a170fcb5dfdf18896033fdcb"
+        "sha": "088110f",
+        "date": "2026-10-30T12:29:49Z",
+        "message": "Merge master into feat/page-document",
+        "url": "https://github.com/luqman-haqeem/palang-ic/commit/088110f9fc5939a0ce1668e488d27c5ccbba72c1"
       },
       {
-        "sha": "2ec7e5b",
-        "date": "2024-05-01T11:21:05Z",
-        "message": "add  indicator if  station offline",
-        "url": "https://github.com/luqman-haqeem/WaterLevel/commit/2ec7e5bd36c97f847d14ca0b49672498e02cc10d"
+        "sha": "509b470",
+        "date": "2026-10-28T15:32:10Z",
+        "message": "chore: add an empty previews block so branch builds can deploy",
+        "url": "https://github.com/luqman-haqeem/palang-ic/commit/509b470f5d693ab281f51b8c6cca1db28aeebb29"
       },
       {
-        "sha": "28aa346",
-        "date": "2024-05-01T10:47:59Z",
-        "message": "Merge pull request #20 from luqman-haqeem/dev",
-        "url": "https://github.com/luqman-haqeem/WaterLevel/commit/28aa346b2ee68ad3cfd9d45a92e4d653a2c90087"
+        "sha": "ef7f955",
+        "date": "2026-10-28T14:18:05Z",
+        "message": "docs: add Sheet to the glossary and give a Page Crop its own orientation",
+        "url": "https://github.com/luqman-haqeem/palang-ic/commit/ef7f95520341fd91e6a86b27dd4218ed1cdc6419"
       },
       {
-        "sha": "0558b3c",
-        "date": "2024-05-01T10:47:29Z",
-        "message": "fix composer  and cron issue",
-        "url": "https://github.com/luqman-haqeem/WaterLevel/commit/0558b3c49240000362ae0929575c9a9ead286a15"
+        "sha": "1a6d871",
+        "date": "2026-10-28T14:17:37Z",
+        "message": "refactor: clearer names and \"why\" docs on the exported helpers",
+        "url": "https://github.com/luqman-haqeem/palang-ic/commit/1a6d871a10710ba46f611425c1dd8074cde3a8de"
       },
       {
-        "sha": "b4f264e",
-        "date": "2024-02-04T03:10:09Z",
-        "message": "Merge pull request #19 from luqman-haqeem/dev",
-        "url": "https://github.com/luqman-haqeem/WaterLevel/commit/b4f264e8592f7db399101c60c4f68d44bcb13055"
+        "sha": "b78d538",
+        "date": "2026-10-28T14:15:34Z",
+        "message": "refactor: move the band's drag bound maths into a tested helper",
+        "url": "https://github.com/luqman-haqeem/palang-ic/commit/b78d53811ffd8bb86dfcf503b0a35e4158508d25"
       },
       {
-        "sha": "2566170",
-        "date": "2024-02-04T03:09:17Z",
-        "message": "add api for  update  the station info",
-        "url": "https://github.com/luqman-haqeem/WaterLevel/commit/25661702289918934b005bed78b352cc27036202"
+        "sha": "687051b",
+        "date": "2026-10-28T14:14:09Z",
+        "message": "refactor: settings and the crop editor read the Copy layout only",
+        "url": "https://github.com/luqman-haqeem/palang-ic/commit/687051bf047949864bcb02d9eb429c97903dbca2"
       },
       {
-        "sha": "8021753",
-        "date": "2024-02-03T12:52:37Z",
-        "message": "fix  subscription issue",
-        "url": "https://github.com/luqman-haqeem/WaterLevel/commit/8021753255743c4a093fa79bd82db83651909a13"
-      }
-    ],
-    "voting-system": [
-      {
-        "sha": "83e930c",
-        "date": "2022-11-01T06:07:53Z",
-        "message": "Merge branch 'master' of https://github.com/luqman1412/voting-system",
-        "url": "https://github.com/luqman-haqeem/voting-system/commit/83e930cc36fe1fdd97bd5ce14c3544f0dc84f206"
-      },
-      {
-        "sha": "a226a59",
-        "date": "2022-11-01T06:07:23Z",
-        "message": "Delete .DS_Store",
-        "url": "https://github.com/luqman-haqeem/voting-system/commit/a226a598289436291b7f2133f59b0de8cb7da29b"
-      },
-      {
-        "sha": "b00197b",
-        "date": "2022-11-01T06:05:33Z",
-        "message": "update git ignore",
-        "url": "https://github.com/luqman-haqeem/voting-system/commit/b00197b7ae204f658432d04c783bc9344c942e39"
-      },
-      {
-        "sha": "5baf5ba",
-        "date": "2022-07-29T09:32:27Z",
-        "message": "add zero as default election id",
-        "url": "https://github.com/luqman-haqeem/voting-system/commit/5baf5bae5c69cb1e7b681b7abb85570e1c9634ca"
-      },
-      {
-        "sha": "d8a89d5",
-        "date": "2022-07-03T13:58:31Z",
-        "message": "Update README.md",
-        "url": "https://github.com/luqman-haqeem/voting-system/commit/d8a89d5c7e661a6188ed8e120dafe80e888fbc02"
-      },
-      {
-        "sha": "168d026",
-        "date": "2022-03-16T12:56:10Z",
-        "message": "add input sanitizeand fix bug on import file",
-        "url": "https://github.com/luqman-haqeem/voting-system/commit/168d026ec3c3159f1ee49a2d41a8d8aaa59ba0b8"
-      },
-      {
-        "sha": "ba61b87",
-        "date": "2022-03-16T12:41:20Z",
-        "message": "fix candidate couter in dashboard",
-        "url": "https://github.com/luqman-haqeem/voting-system/commit/ba61b874f01669e9e8d5530aff8b37fbf21eab2e"
-      },
-      {
-        "sha": "c648f1e",
-        "date": "2022-03-16T12:40:58Z",
-        "message": "format code",
-        "url": "https://github.com/luqman-haqeem/voting-system/commit/c648f1e4468c264c91a13cb28e46f37cc7ec7f3e"
+        "sha": "469ebe3",
+        "date": "2026-10-28T14:12:49Z",
+        "message": "refactor: one scan ceiling for both kinds",
+        "url": "https://github.com/luqman-haqeem/palang-ic/commit/469ebe383dab51d2eab8f5d4ced21ae1aeb0440a"
       }
     ]
   }
